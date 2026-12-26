@@ -131,17 +131,22 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 # Citations
 If you use the source code please cite the following paper:
 
-*Kahraman  Kostas,  Mike  Just,  and  Michael  A.  Lones.   Individual Packet Features are a Risk to Model Generalisation in ML-Based Intrusion Detection., arXiv preprint, arxiv:2406.07578, 2024*
+*Kostas, K., Kostas, R. Y., Just, M., & Lones, M. A. (2025). GeMID: Generalizable Models for IoT Device Identification. Internet of Things, 101806.*
 
 
 ```
-@misc{kostas2024GeMID,
-      title={GeMID: Generalizable Models for Device Identification in IoT Networks.}, 
-      author={Kahraman Kostas and Rabia Yasa Kostas and Mike Just and Michael A. Lones},
-      year={2024},
-      eprint={2411.14441},
-      archivePrefix={arXiv},
-      primaryClass={cs.CR}
+@article{KOSTAS2025101806,
+title = {GeMID: Generalizable models for IoT device identification},
+journal = {Internet of Things},
+volume = {34},
+pages = {101806},
+year = {2025},
+issn = {2542-6605},
+doi = {https://doi.org/10.1016/j.iot.2025.101806},
+url = {https://www.sciencedirect.com/science/article/pii/S2542660525003208},
+author = {Kahraman Kostas and Rabia {Yasa Kostas} and Mike Just and Michael A. Lones},
+keywords = {IoT security, Device identification, Machine learning, Generalizability},
+abstract = {With the proliferation of devices on the Internet of Things (IoT), ensuring their security has become paramount. Device identification (DI), which distinguishes IoT devices based on their traffic patterns, plays a crucial role in both differentiating devices and identifying vulnerable ones, closing a serious security gap. However, existing approaches to DI that build machine learning models often overlook the challenge of model generalizability across diverse network environments. In this study, we propose a novel framework to address this limitation and to evaluate the generalizability of DI models across data sets collected within different network environments. Our approach involves a two-step process: first, we develop a feature and model selection method that is more robust to generalization issues by using a genetic algorithm with external feedback and datasets from distinct environments to refine the selections. Second, the resulting DI models are then tested on further independent datasets to robustly assess their generalizability. We demonstrate the effectiveness of our method by empirically comparing it to alternatives, highlighting how fundamental limitations of commonly employed techniques such as sliding window and flow statistics limit their generalizability. Moreover, we show that statistical methods, widely used in the literature, are unreliable for device identification due to their dependence on network-specific characteristics rather than device-intrinsic properties, challenging the validity of a significant portion of existing research. Our findings advance research in IoT security and device identification, offering insight into improving model effectiveness and mitigating risks in IoT networks.}
 }
 ```
 
